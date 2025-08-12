@@ -32,7 +32,7 @@ function App() {
             projects.map(project => (
               <div key={project._id} className="project-card">
                 <h2>{project.projectName}</h2>
-                <p>Status: {project.status}</p>
+                <p>Project Deadline : {project.deadline}</p>
               </div>
             ))
           ) : (
