@@ -1,0 +1,11 @@
+# This block is for when you deploy your site live
+[build]
+  command = "npm run build"
+  publish = "build"
+  functions = "netlify/functions"
+
+# This block is for local development with 'netlify dev'
+[dev]
+  command = "npm start" # This starts the React dev server
+  port = 8888           # React's default port
+  targetPort = 3000     # The port Netlify will show your site on

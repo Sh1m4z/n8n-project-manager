@@ -1,0 +1,11 @@
+# Dependencies - very large folder, should not be uploaded
+/node_modules
+
+# Local environment variables - contains your secrets!
+.env
+
+# Build output folder - Netlify creates this automatically
+/build
+
+# Local Netlify state
+.netlify
